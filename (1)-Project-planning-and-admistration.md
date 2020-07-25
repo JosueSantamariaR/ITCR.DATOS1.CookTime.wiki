@@ -7,3 +7,8 @@ you'll see incremental development
 * Decomposition of each user story into tasks.
 
 [Jira admin project](https://engineer-ce.atlassian.net/secure/RapidBoard.jspa?rapidView=7&view=planning&selectedIssue=IDC-190&issueLimit=100)
+
+[JavaDoc](https://github.com/Santamix728/ITCR.DATOS1.CookTime/blob/master/CookTimeApp/ServerApi/cooktime1/target/site/apidocs/index.html)
+
+
+
