@@ -1,4 +1,4 @@
-**Write in the json** Insert data into the json to use it as a small database within the program so that the API can load it([View](https://github.com/Santamix728/ITCR.DATOS1.CookTime/blob/17cce4a1f8dfe3e5f6584fe172768f19487fedc1/CookTimeApp/ServerApi/cooktime1/src/main/java/com/cooktime/model/UserJson.java#L349))
+**Write in the json** Insert data into the json to use it as a small database within the program so that the API can load it([View](https://github.com/Santamix728/ITCR.DATOS1.CookTime/blob/17cce4a1f8dfe3e5f6584fe172768f19487fedc1/CookTimeApp/ServerApi/cooktime1/src/main/java/com/cooktime/model/UserJson.java#L350))
 
 **Read the json** Read the data inside the json and get your information to load it into the trees
 
